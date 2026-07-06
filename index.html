@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toufic Abou Ali — Lebanese Founder & Endurance Athlete</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="profile.css">
+  <link rel="stylesheet" href="mobile.css" media="screen and (max-width: 900px)">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader-content">
+    <div class="loader-mark"></div>
+    <div class="loader-name">TOUFIC ABOU ALI</div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<nav class="nav" id="nav">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <span class="dot"></span>
+      <span>TOUFIC ABOU ALI</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="nav-link active">Profile</a></li>
+      <li><a href="record.html" class="nav-link">Record</a></li>
+      <li><a href="ironman.html" class="nav-link">Warsaw 70.3</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="prof-hero">
+  <div class="container">
+    <div class="prof-hero-inner">
+      <div class="prof-hero-left">
+
+        <div class="prof-hero-tagline">Pressure into proof.</div>
+
+        <div class="prof-eyebrow">
+          <span class="dot-red"></span>
+          <span>Lebanese Endurance Athlete × Founder · 2026</span>
+        </div>
+
+        <h1 class="prof-hero-name">
+          Toufic<br>Abou Ali
+        </h1>
+
+        <div class="prof-hero-tags">
+          <span class="prof-tag">19 years old</span>
+          <span class="prof-tag">Montpellier, France</span>
+          <span class="prof-tag">Lebanese 🇱🇧</span>
+          <span class="prof-tag">Founder · Athlete</span>
+          <span class="prof-tag">IRONMAN 70.3 · June 7, 2026</span>
+        </div>
+
+        <p class="prof-hero-intro">
+          On June 7, 2026, Toufic completed his first IRONMAN 70.3 in Warsaw before turning 20 — just 35 days after his second official marathon and 49 days after his fifth official half marathon, while balancing life abroad, leading a 25+ person company, and the demands of endurance training.
+        </p>
+
+        <div class="prof-hero-cta">
+          <a href="record.html" class="btn btn-primary">
+            <span>Athletic Record</span>
+            <span class="btn-arrow">→</span>
+          </a>
+          <a href="ironman.html" class="btn btn-secondary">
+            <span>Warsaw Media Pack</span>
+            <span class="btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="prof-hero-right">
+        <div class="prof-photo-wrap">
+          <img src="assets/images/hero/hero-main.jpg" alt="Toufic Abou Ali"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="prof-photo-placeholder" style="display:none;">
+            <span>Add Portrait Photo</span>
+            <small>assets/images/hero/hero-main.jpg</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prof-ticker">
+    <div class="ticker-track">
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+      <span>FOUNDER &amp; CEO · ATHLETE</span><span class="ticker-dot">●</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BIO ===== -->
+<section class="prof-section" id="bio">
+  <div class="container-narrow">
+    <div class="section-divider reveal">
+      <span class="section-tag">Short Bio</span>
+      <div class="section-divider-line"></div>
+      <span class="section-tag">60 seconds</span>
+    </div>
+
+    <p class="prof-bio-lead reveal">
+      Toufic Abou Ali is a 19-year-old Lebanese founder and endurance athlete based in Montpellier, France. He is the co-founder &amp; co-CEO of Sira. On June 7, 2026, he completed his first IRONMAN 70.3 in Warsaw before turning 20 — 49 days after his 5th official half marathon and 35 days after his 2nd official marathon.
+    </p>
+
+    <div class="prof-stats-row reveal-stagger">
+      <div class="prof-stat">
+        <div class="prof-stat-disc">Races</div>
+        <div class="prof-stat-num" data-count="50">0</div>
+        <div class="prof-stat-detail">documented rows · 28 podium / top-placement rows</div>
+      </div>
+      <div class="prof-stat">
+        <div class="prof-stat-disc">km Tracked</div>
+        <div class="prof-stat-num" data-count="2262.6">0</div>
+        <div class="prof-stat-detail">Oct 2022 — Jun 2026</div>
+      </div>
+      <div class="prof-stat">
+        <div class="prof-stat-disc">Marathons</div>
+        <div class="prof-stat-num" data-count="2">0</div>
+        <div class="prof-stat-detail">Beirut 3:48 · Prague 3:42</div>
+      </div>
+      <div class="prof-stat prof-stat-dark">
+        <div class="prof-stat-disc">IRONMAN</div>
+        <div class="prof-stat-num">70.3</div>
+        <div class="prof-stat-detail">Warsaw · June 7, 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STORY ===== -->
+<section class="prof-section prof-section-dark" id="story">
+  <div class="container-narrow">
+    <div class="section-divider reveal" style="border-color:rgba(255,255,255,0.1);">
+      <span class="section-tag" style="color:var(--red);">Story</span>
+      <div class="section-divider-line" style="background:rgba(255,255,255,0.1);"></div>
+      <span class="section-tag" style="color:rgba(255,255,255,0.3);">The journey</span>
+    </div>
+
+    <p class="prof-story-lead reveal">
+      Toufic grew up between two homes after his parents divorced at birth. At 13, overweight and bullied, he started training and working on himself. Sport became the first place where he learned discipline. Business became the second.
+    </p>
+
+    <div class="prof-timeline reveal-stagger">
+
+      <div class="prof-tl-item">
+        <div class="prof-tl-dot"></div>
+        <div class="prof-tl-content">
+          <span class="prof-tl-year">Age 13 — 2019</span>
+          <h4>The start</h4>
+          <p>Parents divorced at birth. Grew up between two homes. At 13, overweight and bullied — started training and working at the same time. Tried to become an adult earlier than normal. First business attempt. Failed. Tried again.</p>
+        </div>
+      </div>
+
+      <div class="prof-tl-item">
+        <div class="prof-tl-dot"></div>
+        <div class="prof-tl-content">
+          <span class="prof-tl-year">2019 – 2022</span>
+          <h4>Entrepreneur before athlete</h4>
+          <p>Started his first business at 13. Failed 7 times across different projects. At 17, while still in high school, hired by a US video production company as a lead producer. Built Sira into a 25+ person company before turning 18.</p>
+        </div>
+      </div>
+
+      <div class="prof-tl-item">
+        <div class="prof-tl-dot"></div>
+        <div class="prof-tl-content">
+          <span class="prof-tl-year">2023</span>
+          <h4>First races, first wins</h4>
+          <p>Started running in 2021. Started tracking seriously in 2022. By 2023, racing almost every weekend in Lebanon. Won ISF 21KM Half Marathon on debut. Ran Beirut Marathon 8.5K with broken leg &mdash; featured on MTV Lebanon. Co-founded Sira before turning 18.</p>
+        </div>
+      </div>
+
+      <div class="prof-tl-item">
+        <div class="prof-tl-dot"></div>
+        <div class="prof-tl-content">
+          <span class="prof-tl-year">2024</span>
+          <h4>Built while moving</h4>
+          <p>Continued racing across Lebanon. Multiple podiums including 1st U20 finishes at Kharbe, Qabr Shmoon, Tripoli (featured on North Lebanon Sports), and Yanta. Moved alone to France.</p>
+        </div>
+      </div>
+
+      <div class="prof-tl-item">
+        <div class="prof-tl-dot"></div>
+        <div class="prof-tl-content">
+          <span class="prof-tl-year">2025</span>
+          <h4>Fire year</h4>
+          <p>2025 was the fire year: exams, Sira, cash pressure, training, and responsibility at the same time. Registered Sira SARL and built the team to 25 people.</p>
+        </div>
+      </div>
+
+      <div class="prof-tl-item prof-tl-now">
+        <div class="prof-tl-dot prof-tl-dot-red"></div>
+        <div class="prof-tl-content">
+          <span class="prof-tl-year">2026</span>
+          <h4>First IRONMAN 70.3. Seven days before 20.</h4>
+          <p>Prague Marathon PB 3:42:37 · Montpellier HM PB 1:29:26 · IRONMAN 70.3 Warsaw June 7. 113 km.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== MISSION ===== -->
+<section class="prof-section" id="mission">
+  <div class="container-narrow">
+    <div class="section-divider reveal">
+      <span class="section-tag">Mission</span>
+      <div class="section-divider-line"></div>
+      <span class="section-tag">Why Warsaw</span>
+    </div>
+
+    <blockquote class="prof-quote reveal">
+      Through IRONMAN 70.3 Warsaw, Toufic represents Lebanese youth, ambition, discipline, and the diaspora abroad.
+    </blockquote>
+
+    <div class="rmap-outer reveal">
+      <div id="leafletMap" class="leaflet-map-container"></div>
+      <div class="rmap-stats">
+        <div class="rmst-cell">
+          <span class="rmst-n">4</span>
+          <span class="rmst-l">Countries</span>
+        </div>
+        <div class="rmst-cell">
+          <span class="rmst-n">50</span>
+          <span class="rmst-l">Documented Rows</span>
+        </div>
+        <div class="rmst-cell">
+          <span class="rmst-n">22</span>
+          <span class="rmst-l">Podium / Top Placements</span>
+        </div>
+        <div class="rmst-cell rmst-dark">
+          <span class="rmst-n">113 km</span>
+          <span class="rmst-l">Warsaw · Jun 7</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SIRA ===== -->
+<section class="prof-section prof-section-grey" id="sira">
+  <div class="container">
+    <div class="section-divider reveal">
+      <span class="section-tag">Business</span>
+      <div class="section-divider-line"></div>
+      <span class="section-tag">Business · Sira · May 2023 – Present</span>
+    </div>
+
+    <h2 class="headline-l reveal" style="margin-bottom: 32px;">
+      Built while <em class="italic-accent">running.</em>
+    </h2>
+
+    <div class="sira-header reveal">
+      <div class="sira-logo-block">
+        <img src="assets/logos/sira.png" alt="Sira"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <span class="sira-logo-fallback" style="display:none;">SIRA</span>
+      </div>
+      <div class="sira-header-text">
+        <div class="sira-role">Co-Founder &amp; Co-CEO</div>
+        <div class="sira-period">May 2023 – Present · Lebanon (Remote from France)</div>
+      </div>
+    </div>
+
+    <p class="sira-intro-line reveal">
+      Sira helps candidates land dream jobs and helps employers hire the best talent.
+      <a href="https://www.siracareers.com/job-seekers" target="_blank" class="sira-proof-link">Success stories →</a>
+    </p>
+
+    <div class="sira-metrics-big reveal-stagger" style="margin-bottom: 40px;">
+      <div class="sira-metric-big">
+        <strong data-count="25">0</strong>
+        <span>Person team</span>
+      </div>
+      <div class="sira-metric-big">
+        <strong>60K</strong>
+        <span>Community</span>
+      </div>
+      <div class="sira-metric-big">
+        <strong>15M+</strong>
+        <span>Impressions</span>
+      </div>
+      <div class="sira-metric-big">
+        <strong>100+</strong>
+        <span>Workshops</span>
+      </div>
+      <div class="sira-metric-big">
+        <strong>8,000</strong>
+        <span>CVs processed</span>
+      </div>
+      <div class="sira-metric-big">
+        <strong>600</strong>
+        <span>Interviews coordinated</span>
+      </div>
+      <div class="sira-metric-big sira-metric-dark">
+        <strong>50+</strong>
+        <span>Hires supported</span>
+      </div>
+    </div>
+
+    <!-- Extra Sira company ticker intentionally removed to keep the homepage focused on Toufic's athlete-founder story. -->
+  </div>
+</section>
+
+<!-- ===== KEY NUMBERS ===== -->
+<section class="prof-section" id="numbers">
+  <div class="container">
+    <div class="section-divider reveal">
+      <span class="section-tag">By the numbers</span>
+      <div class="section-divider-line"></div>
+      <span class="section-tag">Sport + Business</span>
+    </div>
+
+    <h2 class="headline-l reveal" style="margin-bottom: 64px;">
+      The numbers. <em class="italic-accent">All of them.</em>
+    </h2>
+
+    <div class="prof-numbers-grid reveal-stagger">
+      <div class="prof-num-card">
+        <div class="prof-num-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <span class="prof-num-big">3:42:37</span>
+        <span class="prof-num-label">Marathon PB</span>
+        <span class="prof-num-sub">Prague · May 3, 2026 · Left leg taped</span>
+      </div>
+      <div class="prof-num-card">
+        <div class="prof-num-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <span class="prof-num-big">1:29:26</span>
+        <span class="prof-num-label">Half Marathon PB</span>
+        <span class="prof-num-sub">Montpellier · 9th U23 · 140/4,516</span>
+      </div>
+      <div class="prof-num-card">
+        <div class="prof-num-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/></svg>
+        </div>
+        <span class="prof-num-big">39:42</span>
+        <span class="prof-num-label">10K PB</span>
+        <span class="prof-num-sub">3rd ESM · 23rd Overall</span>
+      </div>
+      <div class="prof-num-card prof-num-dark">
+        <div class="prof-num-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <span class="prof-num-big">60,000</span>
+        <span class="prof-num-label">Sira Community</span>
+        <span class="prof-num-sub">Jobs platform · Lebanon</span>
+      </div>
+      <div class="prof-num-card prof-num-dark">
+        <div class="prof-num-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+        </div>
+        <span class="prof-num-big">25+</span>
+        <span class="prof-num-label">Team at Sira</span>
+        <span class="prof-num-sub">3 departments · Built before 18</span>
+      </div>
+      <div class="prof-num-card prof-num-red">
+        <div class="prof-num-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945"/><path d="M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064"/></svg>
+        </div>
+        <span class="prof-num-big">113 km</span>
+        <span class="prof-num-label">IRONMAN 70.3</span>
+        <span class="prof-num-sub">Warsaw · June 7, 2026 · Age 19</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="prof-section prof-section-grey" id="contact">
+  <div class="container-narrow">
+    <div class="section-divider reveal">
+      <span class="section-tag">Contact</span>
+      <div class="section-divider-line"></div>
+      <span class="section-tag">Sponsorship · Media · Federation</span>
+    </div>
+
+    <h2 class="headline-l reveal" style="margin-bottom: 16px;">
+      Let's <em class="italic-accent">connect.</em>
+    </h2>
+
+    <p class="prof-contact-sub reveal">For media, sponsorship, federation, or partnership inquiries.</p>
+
+    <div class="prof-contact-grid reveal-stagger">
+      <a href="mailto:protoufic@gmail.com" class="prof-contact-card">
+        <div class="prof-cc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <span class="prof-contact-label">Email</span>
+        <span class="prof-contact-val">protoufic@gmail.com</span>
+      </a>
+      <a href="https://siracareers.com" target="_blank" class="prof-contact-card">
+        <div class="prof-cc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+          </svg>
+        </div>
+        <span class="prof-contact-label">Website</span>
+        <span class="prof-contact-val">siracareers.com</span>
+      </a>
+      <a href="https://www.linkedin.com/in/touficabouali" target="_blank" class="prof-contact-card">
+        <div class="prof-cc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
+            <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+          </svg>
+        </div>
+        <span class="prof-contact-label">LinkedIn</span>
+        <span class="prof-contact-val">touficabouali</span>
+      </a>
+      <a href="https://www.instagram.com/touficaa/" target="_blank" class="prof-contact-card">
+        <div class="prof-cc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+          </svg>
+        </div>
+        <span class="prof-contact-label">Instagram</span>
+        <span class="prof-contact-val">@touficaa</span>
+      </a>
+      <a href="https://www.instagram.com/taj_eid/" target="_blank" class="prof-contact-card">
+        <div class="prof-cc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+          </svg>
+        </div>
+        <span class="prof-contact-label">Race Media</span>
+        <span class="prof-contact-val">@taj_eid</span>
+      </a>
+      <a href="https://www.strava.com/athletes/109556347" target="_blank" class="prof-contact-card">
+        <div class="prof-cc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+        </div>
+        <span class="prof-contact-label">Strava</span>
+        <span class="prof-contact-val">athletes/109556347</span>
+      </a>
+    </div>
+
+    <div class="prof-nav-cards reveal-stagger">
+      <a href="record.html" class="prof-nav-card">
+        <span class="prof-nav-tag">Document 02 of 03</span>
+        <h3>Athletic Achievements &amp; Race Highlights</h3>
+        <p>Running and race archive · 28 podium / top-placement rows · Full Strava export · Personal bests · Longest training run</p>
+        <span class="prof-nav-arrow">View record →</span>
+      </a>
+      <a href="ironman.html" class="prof-nav-card prof-nav-dark">
+        <span class="prof-nav-tag">Document 03 of 03</span>
+        <h3>IRONMAN 70.3 Warsaw Media Pack</h3>
+        <p>Race overview · Registration proof · Race bike · Road to Warsaw · Sponsorship · Media use</p>
+        <span class="prof-nav-arrow">View media pack →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Toufic Abou Ali</div>
+        <div class="footer-brand-tagline">Lebanese Founder & Endurance Athlete · 2026</div>
+        <p style="font-size:13px;line-height:1.6;color:var(--grey-400);max-width:380px;">
+          Lebanese founder and endurance athlete. First IRONMAN 70.3 completed in Warsaw on June 7, 2026.
+        </p>
+      </div>
+      <div>
+        <div class="footer-col-title">Documents</div>
+        <ul class="footer-list">
+          <li><a href="index.html">01 — Athlete Profile</a></li>
+          <li><a href="record.html">02 — Athletic Record</a></li>
+          <li><a href="ironman.html">03 — Warsaw Media Pack</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Connect</div>
+        <ul class="footer-list">
+          <li><a href="mailto:protoufic@gmail.com">protoufic@gmail.com</a></li>
+          <li><a href="https://siracareers.com" target="_blank">siracareers.com</a></li>
+          <li><a href="https://www.instagram.com/touficaa/" target="_blank">@touficaa</a></li>
+          <li><a href="https://www.instagram.com/taj_eid/" target="_blank">@taj_eid · Race Media</a></li>
+          <li><a href="https://www.strava.com/athletes/109556347" target="_blank">Strava</a></li>
+          <li><a href="https://www.linkedin.com/in/touficabouali" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Toufic Abou Ali</span>
+      <span>Document 01 of 03 · Lebanese Founder & Endurance Athlete</span>
+    </div>
+  </div>
+</footer>
+
+<div class="download-fab-group">
+  <a href="javascript:window.print()" class="download-fab" title="Print or save Athlete Profile as PDF">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+      <polyline points="7 10 12 15 17 10"/>
+      <line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+    <span>Print / Save Athlete Profile</span>
+  </a>
+</div>
+<button class="print-fab" onclick="window.print()" aria-label="Print">
+  <svg viewBox="0 0 24 24" fill="none">
+    <polyline points="6 9 6 2 18 2 18 9"/>
+    <path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/>
+    <rect x="6" y="14" width="12" height="8"/>
+  </svg>
+</button>
+
+<script src="script.js"></script>
+
+<script>
+(function () {
+  function initMap() {
+    var el = document.getElementById('leafletMap');
+    if (!el || el._leaflet_id) return;
+
+    var map = L.map('leafletMap', {
+      center: [40, 20],
+      zoom: 4,
+      zoomControl: true,
+      scrollWheelZoom: false,
+      attributionControl: false
+    });
+
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+      subdomains: 'abcd',
+      maxZoom: 19
+    }).addTo(map);
+
+    function makeIcon(color, size) {
+      var s = size || 14;
+      var html =
+        '<div style="position:relative;width:' + s + 'px;height:' + s + 'px;">' +
+        '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:' + (s + 18) + 'px;height:' + (s + 18) + 'px;background:' + color + ';opacity:0.18;border-radius:50%;animation:leafPulse 2.2s ease-out infinite;"></div>' +
+        '<div style="position:relative;z-index:2;width:' + s + 'px;height:' + s + 'px;background:' + color + ';border-radius:50%;border:2.5px solid white;box-shadow:0 2px 8px rgba(0,0,0,0.22);"></div>' +
+        '</div>';
+      return L.divIcon({ html: html, className: '', iconSize: [s, s], iconAnchor: [s / 2, s / 2], popupAnchor: [0, -(s / 2) - 8] });
+    }
+
+    var races = [
+      {
+        lat: 33.888, lng: 35.495,
+        name: 'Lebanon \uD83C\uDDF1\uD83C\uDDE7',
+        city: 'Beirut · Tripoli · Barja · Rashaya',
+        color: '#DC2626', size: 18,
+        rows: [['Races', 'Race archive · 2022–2026'], ['Marathon', 'Beirut · May 1, 2025 · 3:48:22'], ['Half', 'ISF 21KM · 1st Place on debut · Age 16'], ['Media', 'MTV Lebanon · 10K with broken leg']]
+      },
+      {
+        lat: 43.61, lng: 3.88,
+        name: 'France \uD83C\uDDEB\uD83C\uDDF7',
+        city: 'Montpellier · 2025–2026',
+        color: '#525252', size: 14,
+        rows: [['Races', '4 races · Current training base'], ['HM PB', '1:29:26 · 9th U23 · 140 / 4,516'], ['10K PB', '39:42 · 3rd ESM · 23rd Overall'], ['5K', '19:48 · 2nd Overall']]
+      },
+      {
+        lat: 50.073, lng: 14.437,
+        name: 'Czech Republic \uD83C\uDDE8\uD83C\uDDFF',
+        city: 'Prague · May 3, 2026',
+        color: '#525252', size: 14,
+        rows: [['Result', 'Marathon PB · 3:42:37'], ['Context', 'Left leg taped and injured'], ['Next', '35 days before Warsaw IRONMAN']]
+      },
+      {
+        lat: 52.229, lng: 21.012,
+        name: 'Poland \uD83C\uDDF5\uD83C\uDDF1',
+        city: 'Warsaw · June 7, 2026',
+        color: '#DC2626', size: 20, iron: true,
+        rows: [['Race', 'IRONMAN 70.3 · 113 km total'], ['Age', '19 · 7 days before turning 20'], ['Type', 'First IRONMAN 70.3']]
+      }
+    ];
+
+    L.polyline([[33.888, 35.495], [43.61, 3.88], [50.073, 14.437], [52.229, 21.012]], {
+      color: '#DC2626', weight: 1.5, opacity: 0.3, dashArray: '5, 8'
+    }).addTo(map);
+
+    races.forEach(function (r) {
+      var marker = L.marker([r.lat, r.lng], { icon: makeIcon(r.color, r.size) }).addTo(map);
+      var badge = r.iron ? '<div style="margin-bottom:10px;"><span style="background:#DC2626;color:white;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:3px 9px;border-radius:2px;font-family:Inter,sans-serif;">IRONMAN 70.3</span></div>' : '';
+      var rows = r.rows.map(function (row) {
+        return '<div style="display:grid;grid-template-columns:52px 1fr;gap:8px;margin-bottom:4px;">' +
+          '<span style="font-size:9px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:#555;font-family:Inter,sans-serif;padding-top:2px;">' + row[0] + '</span>' +
+          '<span style="font-size:11px;color:#ccc;line-height:1.4;font-family:Inter,sans-serif;">' + row[1] + '</span></div>';
+      }).join('');
+      var content = '<div style="padding:16px 18px;min-width:220px;">' +
+        '<div style="font-family:\'Playfair Display\',serif;font-size:17px;font-weight:700;color:#fff;margin-bottom:3px;">' + r.name + '</div>' +
+        '<div style="font-family:Inter,sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#DC2626;font-weight:700;margin-bottom:10px;">' + r.city + '</div>' +
+        badge + rows + '</div>';
+      var popup = L.popup({ closeButton: false, className: 'lmap-popup', maxWidth: 280, offset: [0, -10] }).setContent(content);
+      marker.on('mouseover', function () { marker.bindPopup(popup).openPopup(); });
+      marker.on('click', function () { marker.bindPopup(popup).openPopup(); });
+    });
+
+    map.on('focus', function () { map.scrollWheelZoom.enable(); });
+    map.on('blur', function () { map.scrollWheelZoom.disable(); });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initMap);
+  } else {
+    initMap();
+  }
+})();
+</script>
+
+<style>
+@keyframes leafPulse {
+  0%   { transform: translate(-50%,-50%) scale(0.5); opacity: 0.5; }
+  100% { transform: translate(-50%,-50%) scale(3); opacity: 0; }
+}
+.lmap-popup .leaflet-popup-content-wrapper {
+  background: #0a0a0a;
+  border-radius: 4px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+  padding: 0;
+  border: none;
+}
+.lmap-popup .leaflet-popup-content { margin: 0; padding: 0; }
+.lmap-popup .leaflet-popup-tip { background: #0a0a0a; }
+.leaflet-control-attribution { font-size: 9px !important; opacity: 0.3; }
+</style>
+
+</body>
+</html>
+
+
+
+
